@@ -1,0 +1,31 @@
+name: Import VIVONDA website
+on:
+  push:
+    paths:
+      - 'vivonda-site.part1'
+      - 'vivonda-site.part2'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract site
+        shell: bash
+        run: |
+          if [[ ! -f vivonda-site.part1 || ! -f vivonda-site.part2 ]]; then
+            echo "Both archive parts are required"
+            exit 0
+          fi
+          cat vivonda-site.part1 vivonda-site.part2 > /tmp/vivonda.zip
+          echo '5e84973de78e543a718551cea042fa1b491881fdbd336c3d153856ffecdf2ffc  /tmp/vivonda.zip' | sha256sum -c -
+          unzip -t /tmp/vivonda.zip
+          unzip -o /tmp/vivonda.zip
+          rm vivonda-site.part1 vivonda-site.part2
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Import verified bilingual VIVONDA website'
+          git push
