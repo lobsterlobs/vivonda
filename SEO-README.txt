@@ -1,0 +1,1 @@
+SEO: 17 pages, canonical URLs for vivonda.eu, metadata, Open Graph, Schema.org, sitemap and robots. No advertising or analytics tags. After domain migration verify Google Search Console and submit sitemap.xml. Do not index temporary test deployment; use noindex on the test copy only. No account verification performed.

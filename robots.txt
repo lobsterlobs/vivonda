@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vivonda.eu/sitemap.xml
