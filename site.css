@@ -86,3 +86,10 @@ dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:1
 .soc a{color:inherit;text-underline-offset:4px;padding:4px 0}
 .gal{columns:2;column-gap:14px;margin:36px 0}.gal img{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 14px;break-inside:avoid}.gal img:only-child{column-span:all}
 @media(max-width:560px){.gal{columns:1}}
+
+/* без 3D: кадри от острова */
+.flat #gl{display:none}.flat .s{height:100svh;min-height:640px;color:var(--deep);background:var(--i) 50%/cover;overflow:hidden}
+.flat .s::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#cfeae0 30%,#cfeae000 68%)}
+.flat #hero{--i:url(img/island.jpg)}.flat #bez{--i:url(img/bez.jpg)}.flat #craft{--i:url(img/craft.jpg)}.flat #hvo{--i:url(img/hvo.jpg)}.flat #fla{--i:url(img/fla.jpg)}.flat #idea{--i:url(img/sprout.jpg)}
+.flat #dock{position:absolute;bottom:auto;top:calc(max(100svh,640px) - 130px);opacity:1;visibility:visible;transform:none}
+@media(max-width:820px){.flat .s{background-size:auto 56%;background-position:50% 0;background-repeat:no-repeat;background-color:#cfeae0}.flat .s::before{background:linear-gradient(180deg,#cfeae000 32%,#cfeae0 55%)}.flat #dock{top:calc(max(100svh,640px) - 84px)}}

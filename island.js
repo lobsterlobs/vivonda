@@ -156,4 +156,4 @@ function frame(dt){clock+=dt;const t=calm?30:clock,g=goal();P=calm?Math.round(g)
 size();let last=0;const za=$('#za-nas');
 if(calm){frame(0);addEventListener('scroll',()=>frame(0),{passive:true})}else{const loop=n=>{const dt=Math.min(.05,(n-last)/1000||.016);last=n;if(za.getBoundingClientRect().top>0)frame(dt);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
 let lw=innerWidth;addEventListener('resize',()=>{if(mob&&innerWidth==lw&&Math.abs(H-innerHeight)<170)return;lw=innerWidth;size();if(calm)frame(0)});
-}}
+}else{document.body.classList.add('flat')}}
