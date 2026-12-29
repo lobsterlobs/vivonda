@@ -93,3 +93,5 @@ dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:1
 .flat #hero{--i:url(img/island.jpg)}.flat #bez{--i:url(img/bez.jpg)}.flat #craft{--i:url(img/craft.jpg)}.flat #hvo{--i:url(img/hvo.jpg)}.flat #fla{--i:url(img/fla.jpg)}.flat #idea{--i:url(img/sprout.jpg)}
 .flat #dock{position:absolute;bottom:auto;top:calc(max(100svh,640px) - 130px);opacity:1;visibility:visible;transform:none}
 @media(max-width:820px){.flat .s{background-size:auto 56%;background-position:50% 0;background-repeat:no-repeat;background-color:#cfeae0}.flat .s::before{background:linear-gradient(180deg,#cfeae000 32%,#cfeae0 55%)}.flat #dock{top:calc(max(100svh,640px) - 84px)}}
+
+.foot .pw{grid-column:1/-1;margin-top:18px;padding-top:18px;border-top:1px solid #ffffff2e;font-size:14px}
